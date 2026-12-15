@@ -1,0 +1,80 @@
+DANGANRONPA V3 • Дополнительные режимы v2.4 • Clean
+Для чистой игры из Steam на Windows
+
+Шрифт уже внутри. Из этого ZIP нужно скопировать одну папку data.
+Основной сюжет останется на английском.
+
+Закройте игру. В Steam нажмите правой кнопкой на Danganronpa V3 →
+«Управление» → «Просмотреть локальные файлы». Откроется папка игры
+с файлом Dangan3Win.exe. Внутри неё откройте data\win.
+
+Если вы уже распаковали оба CPK и перенесли все 11 папок в data\win,
+перейдите сразу к шагу 3.
+
+1. РАСПАКУЙТЕ ДВА АРХИВА ИГРЫ
+
+Оставьте около 12 ГБ свободного места. Файл partition_data_win.cpk
+всегда оставляйте на месте. Работать будем только с двумя другими CPK.
+
+Скачайте архив Harmony-Tools для Windows и распакуйте в отдельную папку.
+https://github.com/redssu/Harmony-Tools/releases
+
+Откройте в Проводнике папку с HarmonyTools.exe. Нажмите Ctrl+L,
+введите cmd и нажмите Enter. В открывшемся окне выполните две команды
+по очереди. После каждой дождитесь зелёного сообщения Success.
+
+Команды ниже подходят для стандартной папки Steam. Если игра на другом
+диске или в другой папке, замените путь в кавычках на полный путь к
+соответствующему CPK. Его можно получить через «Копировать как путь».
+
+HarmonyTools.exe cpk extract -f "C:\Program Files (x86)\Steam\steamapps\common\Danganronpa V3 Killing Harmony\data\win\partition_data_win_us.cpk"
+
+HarmonyTools.exe cpk extract -f "C:\Program Files (x86)\Steam\steamapps\common\Danganronpa V3 Killing Harmony\data\win\partition_resident_win.cpk"
+
+2. ПЕРЕНЕСИТЕ 11 ПАПОК В data\win
+
+В data\win появятся две папки с окончанием .decompressed.
+Проверьте число файлов через «Свойства» каждой папки.
+
+partition_data_win_us.cpk.decompressed — 1 597 файлов в 8 папках
+flash, minigame, model, movie, prog_world, trial_font, wrd_data, wrd_script
+
+partition_resident_win.cpk.decompressed — 126 файлов в 3 папках
+boot, game_resident, sound
+
+Если возникла ошибка или файлов меньше, остановитесь. Оставьте CPK на месте.
+Откройте первую папку .decompressed и выделите всё внутри (Ctrl+A).
+Нажмите Ctrl+X, вернитесь на уровень выше в win (Alt+↑) и нажмите Ctrl+V.
+Повторите со второй папкой. Теперь flash и game_resident должны лежать
+прямо в data\win. Все три файла .cpk пока остаются там же.
+
+3. СКОПИРУЙТЕ ПЕРЕВОД И ШРИФТ ЗА ОДИН РАЗ
+
+Вернитесь из win на два уровня вверх, к файлу Dangan3Win.exe.
+В ZIP Clean выделите папку data и нажмите Ctrl+C. Перейдите в папку
+с Dangan3Win.exe и нажмите Ctrl+V. Подтвердите объединение папок
+и замену файлов. Дождитесь окончания копирования.
+
+Если Windows не предложила замену, проверьте путь. Папка data должна
+лежать рядом с Dangan3Win.exe. Лишней папки data\data быть не должно.
+
+4. УБЕРИТЕ ДВА CPK В РЕЗЕРВ И ЗАПУСТИТЕ ИГРУ
+
+После успешной замены создайте папку для резервной копии вне игры.
+Переместите в неё из data\win только эти два файла (Ctrl+X, затем Ctrl+V)
+  partition_data_win_us.cpk
+  partition_resident_win.cpk
+
+Файл partition_data_win.cpk должен остаться в data\win.
+Запустите игру через Steam. Проверьте русский текст в меню казино
+или в другом дополнительном режиме.
+
+КАК УДАЛИТЬ
+
+Закройте игру. Сначала верните оба сохранённых CPK в data\win.
+Если Steam уже восстановил архив, оставьте актуальную копию Steam.
+Затем уберите из data\win только 11 папок, добавленных на шаге 2.
+Проверьте запуск игры, прежде чем удалять резервные копии.
+
+Сборка lolik-lolikov • Нейросетевой перевод Claude • Фанатский проект
+Danganronpa V3: Killing Harmony © Spike Chunsoft
